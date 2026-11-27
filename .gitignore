@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+ENV/
+
+# Logs and databases
+*.log
+*.sqlite
+.snowflake/
+
+# OS specific
+.DS_Store
+Thumbs.db

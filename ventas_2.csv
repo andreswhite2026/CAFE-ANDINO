@@ -1,0 +1,7 @@
+id_venta,fecha,tienda,producto,cantidad,precio_unit
+7,2026-11-04,Bogotá,Capuchino,2,9000
+8,2026-11-04,Medellín,Croissant,3,8000
+9,2026-11-05,Cali,Café americano,6,6500
+10,2026-11-05,Bogotá,Café americano,4,6500
+11,05/11/2026,Medellín,Capuchino,2,9000
+12,2026-11-06,Cali,Croissant,3,8000

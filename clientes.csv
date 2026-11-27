@@ -1,0 +1,6 @@
+id_cliente,nombre,correo,ciudad,nivel
+1,Ana Rojas,ana.rojas@ejemplo.com,Bogotá,oro
+2,Luis Pérez,luis.perez@ejemplo.com,Cali,plata
+3,Marta Díaz,marta.diaz@ejemplo.com,Medellín,oro
+4,Carlos Gil,carlos.gil@ejemplo.com,Bogotá,bronce
+5,Sofía Mora,sofia.mora@ejemplo.com,Cali,oro
