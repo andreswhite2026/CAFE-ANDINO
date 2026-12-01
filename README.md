@@ -25,6 +25,15 @@ Este repositorio contiene la solución completa de ingeniería de datos y arquit
 * **`autonomia.md`**: Definición de niveles de autonomía, lista de 5 acciones críticas bajo supervisión humana y prueba de intento de salto de límites (*guardrail test*).
 * **`bitacora_uso.md`**: Registro auditable de todas las propuestas de agentes, decisiones humanas y verificaciones directas en Snowflake.
 
+### Seleccionar un agente en VS Code
+
+Los archivos de `cafe-andino-agentes/agentes/` son las fichas del ejercicio. Para que los roles también aparezcan en el selector de Copilot Chat, sus perfiles de VS Code están en `.github/agents/`.
+
+1. Abre la carpeta raíz del proyecto en VS Code y abre Copilot Chat.
+2. En el selector **Agent**, elige **Agente SQL**, **Agente de Calidad**, **Agente de Seguridad**, **Agente de Rendimiento** o **Agente Coordinador**.
+3. Escribe la tarea para ese rol. Los especialistas pueden leer y buscar contexto, pero no editar archivos ni ejecutar SQL.
+4. Para demostrarlo en la sustentación, muestra la lista del selector y prueba una pregunta pertinente para el rol elegido. Si no aparecen los perfiles, confirma que abriste la raíz del repositorio y vuelve a cargar la ventana de VS Code.
+
 ---
 
 ### 3. Documentación y Guía de Sustentación
