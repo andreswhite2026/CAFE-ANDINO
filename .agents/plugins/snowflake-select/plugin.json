@@ -1,0 +1,5 @@
+{
+  "name": "snowflake-select",
+  "author": "Café Andino",
+  "description": "Plugin MCP de solo lectura (SELECT) para consultar Snowflake directamente desde Café Andino."
+}

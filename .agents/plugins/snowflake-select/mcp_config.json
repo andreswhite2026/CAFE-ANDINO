@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "snowflake-select": {
+      "command": "python3",
+      "args": [
+        "/home/cohorte5/Descargas/proyectos/CAFE-ANDINO/scripts/snowflake_mcp.py"
+      ]
+    }
+  }
+}
